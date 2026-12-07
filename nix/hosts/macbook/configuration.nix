@@ -97,6 +97,9 @@
     };
   };
 
+  # Disable firewall
+  networking.firewall.enable = lib.mkForce false;
+
   # Declare flatpaks
   services.flatpak.packages = [
     "org.polymc.PolyMC"
