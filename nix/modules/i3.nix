@@ -18,6 +18,9 @@ let cfg = config.i3; in {
       networkmanagerapplet
       networkmanager-strongswan
       thunar
+      bluetui
+      pwvucontrol
+      mpd
     ];
   };
 }
