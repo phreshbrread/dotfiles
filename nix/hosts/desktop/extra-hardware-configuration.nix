@@ -66,4 +66,14 @@
       "nofail"
     ];
   };
+
+  # Other SSD (500GB)
+  fileSystems."/Games" = {
+    device = "/dev/disk/by-uuid/8d5428b5-37e9-43c3-bb4c-503c4136b424";
+    fsType = "btrfs";
+    options = [
+      "defaults"
+      "nofail"
+    ];
+  };
 }

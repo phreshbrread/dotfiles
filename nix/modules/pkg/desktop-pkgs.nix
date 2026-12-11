@@ -33,7 +33,6 @@
       gimp3-with-plugins
       winetricks
       onlyoffice-desktopeditors
-      arrpc
       azahar
       OVMF
       jdk
